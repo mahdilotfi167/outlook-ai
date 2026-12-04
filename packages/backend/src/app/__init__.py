@@ -1,0 +1,1 @@
+"""Outlook assistant backend."""

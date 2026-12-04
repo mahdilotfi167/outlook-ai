@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T20:16:14.224Z",
+  "title": "Design System: Mail Assistant",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Cancellation Ink",
+        "canonical": "#1e4bb8",
+        "tonalRamp": [
+          "#10182e",
+          "#192b57",
+          "#203d84",
+          "#234fb8",
+          "#3d6bdb",
+          "#7b99df",
+          "#b9c7e9",
+          "#e9edf7"
+        ]
+      },
+      "accent-ink": {
+        "role": "accent",
+        "displayName": "Cancellation Ink Text",
+        "canonical": "#1e4bb8",
+        "tonalRamp": [
+          "#10182e",
+          "#192b57",
+          "#203d84",
+          "#234fb8",
+          "#3d6bdb",
+          "#7b99df",
+          "#b9c7e9",
+          "#e9edf7"
+        ]
+      },
+      "accent-soft": {
+        "role": "accent",
+        "displayName": "Cancellation Wash",
+        "canonical": "#e6ecfa",
+        "tonalRamp": [
+          "#11192d",
+          "#1b2d55",
+          "#233f80",
+          "#2952b2",
+          "#436fd6",
+          "#7f9bdc",
+          "#bbc8e8",
+          "#e9edf6"
+        ]
+      },
+      "accent-soft-ink": {
+        "role": "accent",
+        "displayName": "Cancellation Wash Ink",
+        "canonical": "#173a8c",
+        "tonalRamp": [
+          "#10192e",
+          "#192c57",
+          "#203e83",
+          "#2450b8",
+          "#3d6ddb",
+          "#7c99df",
+          "#b9c7e9",
+          "#e9edf7"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#edeff3",
+        "tonalRamp": [
+          "#1a1d23",
+          "#2f3541",
+          "#444d5f",
+          "#596782",
+          "#7685a2",
+          "#a0a9bb",
+          "#cacfd8",
+          "#eeeff2"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#211c1c",
+          "#3d3434",
+          "#584b4b",
+          "#766565",
+          "#958383",
+          "#b4a7a7",
+          "#d5cdcd",
+          "#f1eeee"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Sub-sheet",
+        "canonical": "#f6f7f9",
+        "tonalRamp": [
+          "#1a1d23",
+          "#2f3541",
+          "#444d5f",
+          "#596782",
+          "#7685a2",
+          "#a0a9bb",
+          "#cacfd8",
+          "#eeeff2"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dde1e9",
+        "tonalRamp": [
+          "#1a1d23",
+          "#2f3541",
+          "#434d60",
+          "#586684",
+          "#7584a4",
+          "#9fa8bc",
+          "#cacfd8",
+          "#eeeff2"
+        ]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Pencil Line",
+        "canonical": "#7a8498",
+        "tonalRamp": [
+          "#1c1e21",
+          "#33363e",
+          "#494f5a",
+          "#61697b",
+          "#7e889a",
+          "#a5aab6",
+          "#cdd0d5",
+          "#eeeff1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#121826",
+        "tonalRamp": [
+          "#171c26",
+          "#293247",
+          "#39486a",
+          "#495f93",
+          "#657db4",
+          "#95a3c6",
+          "#c5ccdd",
+          "#eceef3"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#475066",
+        "tonalRamp": [
+          "#1b1d22",
+          "#303540",
+          "#454c5e",
+          "#5b6680",
+          "#7984a0",
+          "#a1a8ba",
+          "#cbcfd7",
+          "#eeeff1"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary",
+        "canonical": "#5c6680",
+        "tonalRamp": [
+          "#1b1d22",
+          "#31353f",
+          "#464d5d",
+          "#5d667f",
+          "#7a849e",
+          "#a2a8b9",
+          "#cccfd7",
+          "#eeeff1"
+        ]
+      },
+      "danger": {
+        "role": "error",
+        "displayName": "Return Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#2f110f",
+          "#591c17",
+          "#87241d",
+          "#bd2a1f",
+          "#e04438",
+          "#e28078",
+          "#ebbbb7",
+          "#f7e9e8"
+        ]
+      },
+      "danger-soft": {
+        "role": "error",
+        "displayName": "Return Wash",
+        "canonical": "#fdecea",
+        "tonalRamp": [
+          "#30110d",
+          "#5c1c15",
+          "#8b2418",
+          "#c32a18",
+          "#e74531",
+          "#e78074",
+          "#edbbb5",
+          "#f8e9e8"
+        ]
+      },
+      "warn": {
+        "role": "warning",
+        "displayName": "Caution Amber",
+        "canonical": "#8a5300",
+        "tonalRamp": [
+          "#34230a",
+          "#63410d",
+          "#97600c",
+          "#d58306",
+          "#faa31e",
+          "#f3bb68",
+          "#f3d8af",
+          "#f9f2e6"
+        ]
+      },
+      "warn-soft": {
+        "role": "warning",
+        "displayName": "Caution Wash",
+        "canonical": "#fff3db",
+        "tonalRamp": [
+          "#34260a",
+          "#63460d",
+          "#97690c",
+          "#d59006",
+          "#fab11e",
+          "#f3c568",
+          "#f3dcaf",
+          "#f9f3e6"
+        ]
+      },
+      "ok": {
+        "role": "success",
+        "displayName": "Connected Green",
+        "canonical": "#1b6b43",
+        "tonalRamp": [
+          "#122b1f",
+          "#1e5238",
+          "#287b52",
+          "#30ab6e",
+          "#4bce8c",
+          "#84d7ad",
+          "#bde5d1",
+          "#eaf5f0"
+        ]
+      },
+      "ok-soft": {
+        "role": "success",
+        "displayName": "Connected Wash",
+        "canonical": "#e5f4ec",
+        "tonalRamp": [
+          "#16271e",
+          "#274a37",
+          "#356e50",
+          "#44986b",
+          "#60b989",
+          "#91caac",
+          "#c3dfd0",
+          "#ecf4ef"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Navy Rail",
+        "canonical": "#11213f",
+        "tonalRamp": [
+          "#131b2b",
+          "#1f3151",
+          "#2a4579",
+          "#325ca9",
+          "#4d79cb",
+          "#86a1d5",
+          "#becbe4",
+          "#eaeef5"
+        ]
+      },
+      "rail-active": {
+        "role": "neutral",
+        "displayName": "Navy Selection",
+        "canonical": "#1c3157",
+        "tonalRamp": [
+          "#141c29",
+          "#22324e",
+          "#2e4775",
+          "#395ea3",
+          "#547cc5",
+          "#8aa3d1",
+          "#c0cce2",
+          "#ebeef5"
+        ]
+      },
+      "rail-ink": {
+        "role": "neutral",
+        "displayName": "Rail Ink",
+        "canonical": "#d5ddee",
+        "tonalRamp": [
+          "#161b27",
+          "#26324a",
+          "#34476f",
+          "#425e99",
+          "#5e7bbb",
+          "#90a3cb",
+          "#c3ccdf",
+          "#eceef4"
+        ]
+      },
+      "rail-muted": {
+        "role": "neutral",
+        "displayName": "Rail Muted",
+        "canonical": "#93a1bf",
+        "tonalRamp": [
+          "#191d24",
+          "#2d3443",
+          "#404b63",
+          "#536488",
+          "#7082a8",
+          "#9ca7bf",
+          "#c8ceda",
+          "#edeff2"
+        ]
+      },
+      "rail-edge": {
+        "role": "primary",
+        "displayName": "Rail Edge",
+        "canonical": "#6c95f0",
+        "tonalRamp": [
+          "#0e1830",
+          "#152b5b",
+          "#193c8a",
+          "#1a4ec2",
+          "#336ae6",
+          "#7598e6",
+          "#b6c7ed",
+          "#e8edf8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Onboarding and empty-state headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and section titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Chat prose; 72-character measure."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "Buttons, rail, forms and tool rows."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels and table headers."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Timestamps, badges and hints."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Handles, ids, JSON and code, always LTR."
+      }
+    },
+    "shadows": [
+      {
+        "name": "overlay",
+        "value": "0 8px 24px rgb(17 24 38 / 0.14)",
+        "purpose": "Popovers, command palette and floating pills only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "dur-fast",
+        "value": "120ms",
+        "purpose": "Hover and focus feedback."
+      },
+      {
+        "name": "dur",
+        "value": "180ms",
+        "purpose": "Popover/sheet enter, tool expand, stamp press."
+      },
+      {
+        "name": "dur-slow",
+        "value": "240ms",
+        "purpose": "Larger sheet transitions."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "All state transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "purpose": "Two-column suggestion chips; sender/subject inline."
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Model picker returns to the header; settings two-pane starts."
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Rail appears (collapsed) and the mobile bar disappears."
+      },
+      {
+        "name": "xl",
+        "value": "1280px",
+        "purpose": "Expanded 264px rail."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "One per view: the action that advances the task.",
+      "html": "<button class=\"ds-btn-primary\">Save provider</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:36px;padding:0 12px;border:0;border-radius:var(--radius-control,6px);background:var(--accent,#1e4bb8);color:#fff;font-family:var(--font-sans,system-ui);font-size:.875rem;font-weight:500;cursor:pointer;transition:background-color 120ms cubic-bezier(.2,0,0,1)}.ds-btn-primary:hover{background:#1a43a3}.ds-btn-primary:focus-visible{outline:2px solid var(--accent-text,#1e4bb8);outline-offset:2px}.ds-btn-primary:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral action beside a primary or a test.",
+      "html": "<button class=\"ds-btn-secondary\">Test connection</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:36px;padding:0 12px;border:1px solid var(--border-strong,#7a8498);border-radius:var(--radius-control,6px);background:var(--surface,#fff);color:var(--ink,#121826);font-family:var(--font-sans,system-ui);font-size:.875rem;cursor:pointer;transition:background-color 120ms cubic-bezier(.2,0,0,1)}.ds-btn-secondary:hover{background:var(--surface-2,#f6f7f9)}.ds-btn-secondary:focus-visible{outline:2px solid var(--accent-text,#1e4bb8);outline-offset:2px}.ds-btn-secondary:disabled{opacity:.5;cursor:not-allowed}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label is always visible; helper or error sits below.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Base URL</span><input class=\"ds-input\" placeholder=\"https://llm.example.com/v1\" /><span class=\"ds-field-help\">Usually ends with /v1</span></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;font-family:var(--font-sans,system-ui)}.ds-field-label{color:var(--ink,#121826);font-size:.8125rem;font-weight:500;line-height:1.25rem}.ds-input{height:36px;border:1px solid var(--border-strong,#7a8498);border-radius:var(--radius-control,6px);background:var(--surface,#fff);color:var(--ink,#121826);padding:7px 10px;font:inherit;font-size:.875rem}.ds-input:focus-visible{outline:2px solid var(--accent-text,#1e4bb8);outline-offset:0;border-color:var(--accent-text,#1e4bb8)}.ds-input::placeholder{color:var(--ink-3,#5c6680)}.ds-field-help{color:var(--ink-3,#5c6680);font-size:.75rem;line-height:1.125rem}"
+    },
+    {
+      "name": "Rail Item",
+      "kind": "nav",
+      "refersTo": "rail-item-active",
+      "description": "Current conversation: tonal row plus a 3px inline-start indicator.",
+      "html": "<a class=\"ds-rail-item\" href=\"#\"><span class=\"ds-rail-dot\"></span>Q3 invoice and the draft</a>",
+      "css": ".ds-rail-item{display:flex;align-items:center;gap:8px;height:36px;padding:0 10px;border-radius:var(--radius-control,6px);background:var(--rail-active,#1c3157);color:var(--rail-ink,#d5ddee);font-family:var(--font-sans,system-ui);font-size:.8125rem;text-decoration:none;position:relative;overflow:hidden}.ds-rail-dot{position:absolute;inset-block:4px;inset-inline-start:0;width:3px;border-radius:999px;background:var(--rail-edge,#6c95f0)}.ds-rail-item:hover{background:var(--rail-active,#1c3157)}.ds-rail-item:focus-visible{outline:2px solid var(--rail-edge,#6c95f0);outline-offset:1px}"
+    },
+    {
+      "name": "Tool Row",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Every tool call is a legible row: icon tile, title, summary, state and chevron.",
+      "html": "<div class=\"ds-tool\"><span class=\"ds-tool-icon\">▤</span><div class=\"ds-tool-body\"><strong>Mail search</strong><span>Inbox · “Q3 invoice”</span></div><span class=\"ds-tool-state\">3 messages</span><span aria-hidden=\"true\">⌄</span></div>",
+      "css": ".ds-tool{display:flex;align-items:center;gap:10px;border:1px solid var(--border,#dde1e9);border-radius:var(--radius-card,10px);background:var(--surface,#fff);padding:8px 10px;font-family:var(--font-sans,system-ui);color:var(--ink,#121826)}.ds-tool-icon{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--surface-2,#f6f7f9);color:var(--ink-2,#475066);font-size:14px}.ds-tool-body{display:flex;flex-direction:column;min-width:0;flex:1}.ds-tool-body strong{font-size:.8125rem;font-weight:600}.ds-tool-body span{font-size:.75rem;color:var(--ink-2,#475066)}.ds-tool-state{font-size:.75rem;color:var(--ink-3,#5c6680);white-space:nowrap}"
+    },
+    {
+      "name": "Postmark",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "The one expressive object: a cancellation stamp on an unsent draft.",
+      "html": "<svg class=\"ds-postmark\" width=\"88\" height=\"88\" viewBox=\"0 0 88 88\" role=\"img\" aria-label=\"Draft, not sent, 3 December, 14:32\"><circle cx=\"44\" cy=\"44\" r=\"40\" fill=\"none\" stroke=\"#1e4bb8\" stroke-width=\"2.5\"/><circle cx=\"44\" cy=\"44\" r=\"35\" fill=\"none\" stroke=\"#1e4bb8\"/><g fill=\"#1e4bb8\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"><text x=\"44\" y=\"30\" font-size=\"8.6\" font-weight=\"600\" letter-spacing=\"1.2\">DRAFT</text><line x1=\"22\" y1=\"36\" x2=\"66\" y2=\"36\" stroke=\"#1e4bb8\" stroke-width=\".8\"/><text x=\"44\" y=\"45\" font-size=\"9.5\">3 Dec</text><text x=\"44\" y=\"55\" font-size=\"10\">14:32</text><line x1=\"22\" y1=\"59\" x2=\"66\" y2=\"59\" stroke=\"#1e4bb8\" stroke-width=\".8\"/><text x=\"44\" y=\"68\" font-size=\"7.2\" font-weight=\"600\">NOT SENT</text></g></svg>",
+      "css": ".ds-postmark{display:inline-block;transform:rotate(-6deg);color:#1e4bb8}.ds-postmark *{vector-effect:non-scaling-stroke}.ds-postmark:dir(rtl){transform:rotate(6deg)}"
+    },
+    {
+      "name": "Approval Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Stays lit until answered; never auto-focuses Approve.",
+      "html": "<div class=\"ds-approval\" role=\"alert\"><p class=\"ds-approval-title\">Needs your approval</p><p class=\"ds-approval-action\">Move 3 messages to Deleted Items</p><p class=\"ds-approval-risk\">Risk: moves items to Deleted Items · you can restore them</p><div class=\"ds-approval-actions\"><button class=\"ds-decline\">Decline</button><button class=\"ds-approve\">Approve</button></div></div>",
+      "css": ".ds-approval{border:1px solid color-mix(in srgb,#8a5300 30%,transparent);border-inline-start:3px solid var(--warn,#8a5300);border-radius:var(--radius-card,10px);background:var(--warn-soft,#fff3db);padding:12px;font-family:var(--font-sans,system-ui);color:var(--ink,#121826)}.ds-approval-title{margin:0 0 4px;color:var(--warn,#8a5300);font-weight:600;font-size:.875rem}.ds-approval-action{margin:0;font-size:.875rem}.ds-approval-risk{margin:8px 0 0;font-size:.75rem;color:var(--ink-2,#475066)}.ds-approval-actions{display:flex;gap:8px;margin-top:12px}.ds-decline,.ds-approve{height:32px;padding:0 12px;border-radius:6px;font:inherit;font-size:.8125rem;cursor:pointer}.ds-decline{background:var(--surface,#fff);border:1px solid var(--border-strong,#7a8498);color:var(--ink,#121826)}.ds-approve{background:var(--accent,#1e4bb8);border:0;color:#fff}.ds-approve:focus-visible,.ds-decline:focus-visible{outline:2px solid var(--accent-text,#1e4bb8);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Postmarked Mailroom",
+    "overview": "The interface is a quiet workroom for someone reading bank mail in two languages for hours. It borrows the mailroom's ruled forms, franking marks and cancellation ink, but only in type, palette, density and one object. Navigation, forms and chat stay standard: the scene never becomes costume.\n\nThe committed direction is navy rail + cool paper ground + one cancellation-ink blue. Vazirmatn carries Persian and Latin in the same family; numerals are tabular wherever a person compares times, counts or dates. Borders are hairlines, rows are compact, and depth is almost entirely tonal. The single expressive move is the postmark on a draft, which says DRAFT · NOT SENT and makes the product's safety promise visible.",
+    "keyCharacteristics": [
+      "Calm, ruled, aligned, and dense enough for a work tool.",
+      "One accent, used only for action, selection, links, focus and the stamp.",
+      "No decoration: flat surfaces, hairline rules, whitespace for grouping.",
+      "Bilingual by construction: every pattern mirrors, every prose block resolves its own direction, and message content is never converted.",
+      "Status is never color alone: icon plus words."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "The cancellation blue is for primary action, current selection, links, focus and the stamp. It is never decoration, a heading color, or an inactive state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Times, counts, table numbers and stamp times use tabular figures. Chrome numbers go through Intl with the user's language, calendar and numeral choice; message content is never converted.",
+        "section": "typography"
+      },
+      {
+        "name": "The Logical Mirror Rule",
+        "body": "Every margin, inset, border, radius and alignment is logical. The rail, composer, messages, approval bar and postmark waves mirror in RTL; icons flip only when they imply direction.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "A shadow means this floats above the page. If the surface is in the page, it gets a border or a tone, not a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Postmark Rule",
+        "body": "The postmark marks an unsent draft and the setup completion screen. It is the only rotated, expressive object; it never suggests sending.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the accent under ~10% of a screen; its rarity carries meaning.",
+      "Do use 36 px rows/controls and tabular numerals in every table, time and count.",
+      "Do write dir=\"auto\" on every prose block, list item, table cell and tool row; isolate emails, handles, ids and code with <bdi> or dir=\"ltr\".",
+      "Do show a tool's risk as icon + words (\"Read\", \"Change\", \"Delete\").",
+      "Do keep drafts visibly unsent: postmark, saved-to-Drafts note, no send affordance.",
+      "Do pair every status dot with a label and every error with a recovery."
+    ],
+    "donts": [
+      "Don't send email, suggest sending inside draft components, or hide the no-send rule.",
+      "Don't add paper grain, torn edges, envelope decoration or stamp textures.",
+      "Don't use accent for decoration, headings or inactive states.",
+      "Don't put shadows on resting cards or use gradients/glass.",
+      "Don't use physical margin/padding/border/inset utilities; the check:logical-css gate rejects them.",
+      "Don't convert numerals or dates inside message bodies; only chrome follows the Appearance settings."
+    ]
+  }
+}

@@ -240,3 +240,28 @@ Result: OK.
 2. Build the `MailProvider` wrapper around EWS and the local index/pipeline.
 3. Add the policy gate and audit log before enabling any write automation.
 4. Re-run this test whenever the Exchange server, certificate or network path changes.
+# Outlook AI application
+
+For local development, install Python 3.13, uv, Node 22 and pnpm 9, then run
+`make setup`. Run `make dev-backend` and `make dev-web` in separate terminals.
+The development backend uses synthetic mail. `make dev-web-mock` runs the web
+client independently using its fixtures.
+
+For Docker, create `./data` and make it writable by container UID 10001
+(`sudo install -d -m 0700 -o 10001 -g 10001 ./data` for a new directory on Linux).
+Then run `docker compose up --build` and open <http://localhost:8000>. Set the
+admin password and configure your mailbox and provider through the UI. Back up
+the whole `/data` volume, including `secret.key`; if you supply `APP_SECRET_KEY`,
+back up that key separately. Serve behind HTTPS if accessed remotely.
+
+The container needs a route to the private Exchange host. Start with Docker's
+bridge network; if your VPN does not route bridge traffic, route the VPN subnet
+into Docker or use Linux host networking and remove the Compose port mapping.
+For proxied LLM access, configure `HTTPS_PROXY` and set `NO_PROXY` to include
+`email.bluteam.ir,172.16.0.0/12,localhost,127.0.0.1`. Codex subscription access
+is currently disabled while its inference flow remains unverified.
+
+Run `make lint test` for package checks. Install Chromium with
+`pnpm --dir web exec playwright install --with-deps chromium`, then run
+`make docker e2e` for the synthetic browser suite. See [live release checks](tests/e2e/LIVE.md)
+for the steps requiring real accounts.

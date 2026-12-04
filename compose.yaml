@@ -1,0 +1,12 @@
+services:
+  outlook:
+    build: .
+    ports:
+      - "8000:8000"
+      # - "1455:1455"
+    volumes:
+      - ./data:/data
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

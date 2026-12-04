@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "outlook-tools"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "exchangelib[ntlm]>=5.6,<6", "fastmcp>=2.14,<4", "pydantic>=2",
+    "beautifulsoup4", "lxml", "markdown-it-py", "pypdf", "python-docx",
+    "openpyxl", "anyio", "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "ruff", "pyright", "jsonschema"]
+
+[project.scripts]
+outlook-tools = "outlook_tools.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/outlook_tools"]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+markers = ["live: uses an explicitly configured Exchange test mailbox"]

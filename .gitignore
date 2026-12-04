@@ -10,3 +10,6 @@ dump-*/
 .uv-cache/
 .pytest_cache/
 .ruff_cache/
+/data/
+/test-results/
+/playwright-report/

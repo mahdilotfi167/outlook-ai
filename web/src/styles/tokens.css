@@ -1,0 +1,91 @@
+/*
+ * Provisional palette until the Bluteam/Blubank brand assets arrive.
+ * Components use these tokens only. Brand overrides live in src/brand/brand.css.
+ * Every text pair below is measured by scripts/check-contrast.ts.
+ */
+:root {
+  color-scheme: light;
+
+  --ground: #edeff3;
+  --surface: #ffffff;
+  --surface-2: #f6f7f9;
+  --border: #dde1e9;
+  --border-strong: #7a8498;
+
+  --ink: #121826;
+  --ink-2: #475066;
+  --ink-3: #5c6680;
+
+  --accent: #1e4bb8;
+  --accent-text: #1e4bb8;
+  --accent-soft: #e6ecfa;
+  --accent-soft-ink: #173a8c;
+  --accent-contrast: #ffffff;
+
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --warn: #8a5300;
+  --warn-soft: #fff3db;
+  --ok: #1b6b43;
+  --ok-soft: #e5f4ec;
+
+  --rail: #11213f;
+  --rail-active: #1c3157;
+  --rail-ink: #d5ddee;
+  --rail-muted: #93a1bf;
+  --rail-edge: #6c95f0;
+
+  --stamp-ink: color-mix(in srgb, var(--accent-text) 90%, transparent);
+  --focus: var(--accent-text);
+  --scrim: rgb(17 24 38 / 0.38);
+  --shadow-popover: 0 8px 24px rgb(17 24 38 / 0.14);
+
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-overlay: 12px;
+
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --dur-slow: 240ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  --rail-w: 264px;
+  --rail-w-collapsed: 64px;
+  --header-h: 56px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ground: #0b1220;
+  --surface: #121b2e;
+  --surface-2: #0f1728;
+  --border: #24304a;
+  --border-strong: #6c7894;
+
+  --ink: #e8ecf4;
+  --ink-2: #aab4c8;
+  --ink-3: #8693ac;
+
+  --accent: #3e6de0;
+  --accent-text: #8fb0ff;
+  --accent-soft: #1b2d57;
+  --accent-soft-ink: #b9ccff;
+  --accent-contrast: #ffffff;
+
+  --danger: #ff8a80;
+  --danger-soft: #3a1717;
+  --warn: #f2b960;
+  --warn-soft: #3a2a0b;
+  --ok: #6fd3a0;
+  --ok-soft: #12301f;
+
+  --rail: #070d19;
+  --rail-active: #14213a;
+  --rail-ink: #c9d3e8;
+  --rail-muted: #8190ae;
+  --rail-edge: #8fb0ff;
+
+  --scrim: rgb(0 0 0 / 0.55);
+  --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.5);
+}

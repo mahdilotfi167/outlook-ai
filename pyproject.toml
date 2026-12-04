@@ -2,18 +2,26 @@
 name = "outlook-ai"
 version = "0.1.0"
 description = "AI email automation for the Bluteam Exchange Server"
-requires-python = ">=3.11"
-dependencies = [
-    "exchangelib[ntlm]>=5.6,<6",
-]
+requires-python = ">=3.13"
+dependencies = ["outlook-backend", "outlook-tools"]
 
 [project.optional-dependencies]
 kerberos = ["requests-gssapi>=1.3"]
-dev = ["pytest>=8"]
+
+[dependency-groups]
+scripts = ["exchangelib>=5.6,<6", "python-dotenv"]
+dev = ["pytest", "pytest-asyncio", "ruff", "pyright", "jsonschema"]
 
 [tool.uv]
-# This repository currently ships scripts, not an installable package.
 package = false
+default-groups = ["dev", "scripts"]
+
+[tool.uv.workspace]
+members = ["packages/backend", "packages/tools"]
+
+[tool.uv.sources]
+outlook-backend = { workspace = true }
+outlook-tools = { workspace = true }
 
 [tool.ruff]
 target-version = "py311"

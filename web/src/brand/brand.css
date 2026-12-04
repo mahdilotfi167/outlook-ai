@@ -1,0 +1,16 @@
+/*
+ * Brand slot. Replace the logo (src/brand/logo.svg) and the values below when
+ * Bluteam/Blubank supplies its identity. Components never read raw colors.
+ * The provisional palette in src/styles/tokens.css is the fallback.
+ *
+ * To override, uncomment and set real values:
+ * :root {
+ *   --accent: #0b57d0;
+ *   --accent-text: #0b57d0;
+ *   --rail: #0a1c38;
+ * }
+ */
+:root {
+  --brand-name-en: 'Mail Assistant';
+  --brand-name-fa: 'دستیار ایمیل';
+}

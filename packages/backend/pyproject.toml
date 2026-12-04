@@ -1,0 +1,38 @@
+[project]
+name = "outlook-backend"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+  "fastapi", "uvicorn[standard]", "pydantic-ai-slim[openai,mcp]==2.77.0", "fastmcp>=3,<4",
+  "sqlalchemy[asyncio]", "aiosqlite", "alembic", "cryptography", "argon2-cffi", "httpx",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "ruff", "pyright"]
+
+[project.optional-dependencies]
+exchange = ["outlook-tools"]
+
+[tool.uv.sources]
+outlook-tools = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/app"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
